@@ -17,7 +17,7 @@ const items: NavItem[] = [
 
 export function BottomNav() {
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-40 bg-surface-container-lowest border-t border-outline-variant shadow-top-nav safe-area-bottom">
+    <nav className="sticky bottom-0 left-0 right-0 z-40 bg-surface-container-lowest border-t border-outline-variant shadow-top-nav safe-area-bottom">
       <ul className="flex items-center justify-around h-16">
         {items.map((item) => (
           <li key={item.to} className="flex-1">

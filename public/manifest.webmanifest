@@ -1,0 +1,26 @@
+{
+  "name": "IVOIR.PHARMA",
+  "short_name": "IVOIR.PHARMA",
+  "description": "Trouvez vos pharmacies de garde, commandez vos médicaments et gérez votre carnet de santé en Côte d'Ivoire.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d631b",
+  "theme_color": "#0d631b",
+  "lang": "fr-CI",
+  "categories": ["health", "medical", "lifestyle"],
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}
