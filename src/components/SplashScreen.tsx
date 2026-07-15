@@ -45,17 +45,24 @@ export function SplashScreen({ duration = 1400, onFinished }: SplashScreenProps)
       }}
     >
       <div
-        className="w-[120px] h-[120px] rounded-[28px] flex items-center justify-center animate-splash-pop"
+        className="w-[160px] h-[160px] rounded-[36px] flex items-center justify-center animate-splash-pop"
         style={{
-          background: 'rgba(255,255,255,0.08)',
+          background: '#ffffff',
           boxShadow:
-            '0 20px 60px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.2)',
+            '0 20px 60px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.6)',
         }}
       >
-        <img src="/logo.svg" alt="" aria-hidden="true" className="w-[78px] h-[78px] animate-splash-float" />
+        <img
+          src="/logo.png"
+          alt=""
+          aria-hidden="true"
+          className="w-[132px] h-[132px] object-contain animate-splash-float"
+        />
       </div>
 
-      <h1 className="mt-2 text-[26px] font-extrabold tracking-[0.06em]">IVOIR.PHARMA</h1>
+      <h1 className="mt-2 text-[28px] font-extrabold tracking-[0.04em]">
+        IVOIR<span className="text-[#ffb68f]">.PHARMA</span>
+      </h1>
       <p className="text-sm font-medium text-white/85 -mt-3">Votre santé, notre priorité</p>
 
       <div className="mt-2 inline-flex gap-1.5" aria-hidden="true">

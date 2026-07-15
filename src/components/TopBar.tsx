@@ -30,8 +30,8 @@ export function TopBar({ location = 'Abidjan', showBack = false, showAvatar = fa
               <Icon name="arrow_back" />
             </button>
           )}
-          <div className="w-10 h-10 rounded-lg bg-primary-container/10 flex items-center justify-center text-primary">
-            <Icon name="local_pharmacy" filled size={22} />
+          <div className="w-10 h-10 rounded-lg flex items-center justify-center overflow-hidden">
+            <img src="/logo.png" alt="IVOIR.PHARMA" className="w-10 h-10 object-contain" />
           </div>
           <span className="text-primary font-bold text-title-md tracking-tight">IVOIR.PHARMA</span>
         </div>
